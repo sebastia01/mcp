@@ -1,0 +1,31 @@
+{
+  "name": "ups-tools-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server providing UPS package management tools for watsonx orchestrate",
+  "type": "module",
+  "main": "ups-tools-server.js",
+  "bin": {
+    "ups-tools-server": "./ups-tools-server.js"
+  },
+  "scripts": {
+    "start": "node ups-tools-server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ups",
+    "package-tracking",
+    "delivery",
+    "watsonx",
+    "orchestrate"
+  ],
+  "author": "UPS Tools Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
